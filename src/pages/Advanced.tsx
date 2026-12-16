@@ -165,6 +165,34 @@ Sitemap: https://www.yourdomain.co.uk/sitemap.xml`}</code></pre>
   <url><loc>https://www.yourdomain.co.uk/advanced</loc></url>
 </urlset>`}</code></pre>
 
+            <h3>A prompt to get Open Code to handle SEO</h3>
+            <p>
+              Once your real practice details are decided, you can paste a prompt like this into Open Code (in your project folder). It tells the agent exactly what to change, so you don&apos;t have to edit meta tags by hand.
+            </p>
+            <div className="prompt-block">
+              <p className="prompt-label">Template prompt (copy and adapt)</p>
+              <pre><code>{`Please SEO-optimise this website for a small UK private GP practice. Use the real details below and make the changes directly in the code.
+
+Practice details:
+- Doctor name: [Dr Jennifer ...]
+- Practice name: [Practice name]
+- Town/area served: [Town/area, e.g. Solihull, West Midlands]
+- Main services: [e.g. private GP appointments, health checks, women's health]
+- Website URL: [https://www.yourdomain.co.uk]
+- Phone/email shown on site: [phone / email]
+
+Do the following:
+1. Update index.html: write a clear, specific <title> (e.g. "Dr [Name] | Private GP in [Town]") and a meta description (~150 chars) that mentions the service and area in plain English.
+2. Add canonical, Open Graph, and Twitter meta tags (og:title, og:description, og:url, og:type, og:image, twitter:card). Point og:image at /og-image.jpg (I will add that file to public/).
+3. Make sure each page has one clear H1 and a sensible heading structure (H2/H3) that uses the real service/area wording naturally (no keyword stuffing).
+4. Add/refresh public/robots.txt and public/sitemap.xml using my real domain, listing the real pages.
+5. Add meaningful alt text for any non-decorative images; use empty alt="" for purely decorative ones.
+6. Keep it privacy-friendly: do not add analytics, tracking scripts, or third-party cookies.
+7. Keep the site fast and accessible (semantic HTML, good contrast, no unnecessary scripts).
+
+Show me a summary of the files you changed.`}</code></pre>
+            </div>
+
             <div className="note">
               <p className="note-title">Honest expectation</p>
               <p>A new site won&apos;t rank instantly. For a niche local practice, clear content + a Google Business Profile + a real domain is usually enough to be findable by name and by “private GP in [area]” over time. Be wary of anyone promising instant rankings.</p>
