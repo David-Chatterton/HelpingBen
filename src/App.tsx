@@ -10,15 +10,15 @@ type Section = {
 
 const sections: Section[] = [
   { id: 'overview', label: 'Overview', kicker: 'Start here', title: 'A practical setup plan' },
-  { id: 'domain-1', label: '1. Domain & DNS', kicker: 'Domain 1', title: 'Register a domain with Cloudflare' },
-  { id: 'domain-2', label: '2. Open Code', kicker: 'Domain 2', title: 'Install Open Code and work locally' },
-  { id: 'domain-3', label: '3. GitHub', kicker: 'Domain 3', title: 'Use GitHub for version control' },
-  { id: 'domain-4', label: '4. Prerequisites', kicker: 'Domain 4', title: 'Install Node.js and the tools you need' },
-  { id: 'domain-5', label: '5. Build the site', kicker: 'Domain 5', title: 'Build a simple, no-regrets website' },
-  { id: 'domain-6', label: '6. Vercel', kicker: 'Domain 6', title: 'Deploy with Vercel and connect DNS' },
-  { id: 'domain-7', label: '7. Google Workspace', kicker: 'Domain 7', title: 'Set up Google Workspace on your domain' },
-  { id: 'domain-8', label: '8. Recommended tools', kicker: 'Domain 8', title: 'Helpful tools for a clinical practice' },
-  { id: 'domain-9', label: '9. Records', kicker: 'Domain 9', title: 'A sensible structure for medical records' },
+  { id: 'domain-1', label: '1. Domain & DNS', kicker: 'Section 1', title: 'Register a domain with Cloudflare' },
+  { id: 'domain-2', label: '2. Open Code', kicker: 'Section 2', title: 'Install Open Code and work locally' },
+  { id: 'domain-3', label: '3. GitHub', kicker: 'Section 3', title: 'Use GitHub for version control' },
+  { id: 'domain-4', label: '4. Prerequisites', kicker: 'Section 4', title: 'Install Node.js and the tools you need' },
+  { id: 'domain-5', label: '5. Build the site', kicker: 'Section 5', title: 'Build a simple, no-regrets website' },
+  { id: 'domain-6', label: '6. Vercel', kicker: 'Section 6', title: 'Deploy with Vercel and connect DNS' },
+  { id: 'domain-7', label: '7. Google Workspace', kicker: 'Section 7', title: 'Set up Google Workspace on your domain' },
+  { id: 'domain-8', label: '8. Recommended tools', kicker: 'Section 8', title: 'Helpful tools for a clinical practice' },
+  { id: 'domain-9', label: '9. Records', kicker: 'Section 9', title: 'A sensible structure for medical records' },
   { id: 'evaluation', label: 'Open Code vs Claude Code', kicker: 'Evaluation', title: 'Is Open Code the better choice here?' },
 ]
 
@@ -104,13 +104,13 @@ function App() {
               <p>
                 Because Jen is a GP, assume anything related to patients may be sensitive. Keep patient data
                 out of the website itself. The website should only publish information and provide a way to get
-                in touch; patient records belong in properly controlled systems (covered in Domains 7 and 9).
+                in touch; patient records belong in properly controlled systems (covered in Sections 7 and 9).
               </p>
             </div>
           </section>
 
           <section id="domain-1" className="section">
-            <p className="kicker">Domain 1</p>
+            <p className="kicker">Section 1</p>
             <h2>Register a domain with Cloudflare</h2>
             <p>
               A domain is your address on the web (for example, <code>drjen.co.uk</code>). Cloudflare is a good
@@ -148,7 +148,7 @@ function App() {
 
             <h3>What you&apos;ll actually do in Cloudflare day to day</h3>
             <ul>
-              <li><strong>Manage DNS records.</strong> A DNS record is a small instruction that tells the internet where to find things for your domain. The main ones you&apos;ll use are <code>A</code> / <code>CNAME</code> records (for the website) and <code>MX</code> / <code>TXT</code> records (for email, in Domain 7).</li>
+              <li><strong>Manage DNS records.</strong> A DNS record is a small instruction that tells the internet where to find things for your domain. The main ones you&apos;ll use are <code>A</code> / <code>CNAME</code> records (for the website) and <code>MX</code> / <code>TXT</code> records (for email, in Section 7).</li>
               <li><strong>Point the domain at your deployment.</strong> When the site is live on Vercel, you&apos;ll add a record that points your domain to Vercel. Vercel will show you the exact record to add.</li>
               <li><strong>Use Cloudflare&apos;s proxy for protection.</strong> For website records you can turn the proxy on (the orange cloud). This hides your origin server&apos;s address and lets Cloudflare absorb malicious traffic. Keep the proxy <em>off</em> (grey cloud, “DNS only”) for mail-related records.</li>
             </ul>
@@ -160,7 +160,7 @@ function App() {
           </section>
 
           <section id="domain-2" className="section">
-            <p className="kicker">Domain 2</p>
+            <p className="kicker">Section 2</p>
             <h2>Install Open Code and work locally</h2>
             <p>
               <strong>Open Code</strong> is an open-source coding agent that runs in your terminal. You describe what you want in plain English and it reads, writes, and runs code in a folder on your machine. We&apos;ll use the <strong>Big Pickle</strong> model, which is free and capable enough for building and editing a site like this.
@@ -234,7 +234,7 @@ function App() {
           </section>
 
           <section id="domain-3" className="section">
-            <p className="kicker">Domain 3</p>
+            <p className="kicker">Section 3</p>
             <h2>Use GitHub for version control</h2>
             <p>
               <strong>GitHub</strong> is where your code will live online. It gives you two big things: a backup of your work, and a history of every change. That history (called “version control”, powered by a tool named <code>git</code>) means you can try ideas safely &mdash; if something breaks, you can go back to a version that worked.
@@ -243,7 +243,7 @@ function App() {
             <h3>Why this matters</h3>
             <ul>
               <li>You can experiment on your own machine and only “push” changes when you&apos;re happy with them.</li>
-              <li>Vercel (Domain 6) connects to GitHub and automatically publishes your site whenever you push an update.</li>
+              <li>Vercel (Section 6) connects to GitHub and automatically publishes your site whenever you push an update.</li>
               <li>It gives you a clean record of what changed and when &mdash; useful if you ever get help from someone else.</li>
             </ul>
 
@@ -311,7 +311,7 @@ git push -u origin main`}</code></pre>
           </section>
 
           <section id="domain-4" className="section">
-            <p className="kicker">Domain 4</p>
+            <p className="kicker">Section 4</p>
             <h2>Install Node.js and the tools you need</h2>
             <p>
               To build and preview the website on your own machine you need <strong>Node.js</strong> (the engine that runs JavaScript tooling) and <strong>npm</strong> (the Node package manager, which comes with it). On Windows, the most frictionless way to install them is via <strong>Chocolatey</strong>, a package manager for Windows.
@@ -369,7 +369,7 @@ npm -v`}</code></pre>
           </section>
 
           <section id="domain-5" className="section">
-            <p className="kicker">Domain 5</p>
+            <p className="kicker">Section 5</p>
             <h2>Build a simple, no-regrets website</h2>
             <p>
               The aim is a small, professional site that tells patients who Jen is, what she offers, and how to get in touch. The safest and most maintainable way to do this is a <strong>front-end-only</strong> website: no server, no database, no login system to secure.
@@ -379,7 +379,7 @@ npm -v`}</code></pre>
             <ul>
               <li><strong>Vite + React + TypeScript.</strong> A modern, widely-used foundation. It&apos;s fast, well documented, and easy for any future developer (or tool) to work with. You are not locked in to a proprietary website builder.</li>
               <li><strong>Front-end only.</strong> No backend to manage. This keeps hosting free/cheap and removes a whole class of security and maintenance problems.</li>
-              <li><strong>Contact via details or a Google Form.</strong> For a small private practice, list a phone number and email address, and/or link to a Google Form that writes responses into a Google Sheet. This gives you “form to spreadsheet” without building or securing your own backend. (More on this in Domain 7.)</li>
+              <li><strong>Contact via details or a Google Form.</strong> For a small private practice, list a phone number and email address, and/or link to a Google Form that writes responses into a Google Sheet. This gives you “form to spreadsheet” without building or securing your own backend. (More on this in Section 7.)</li>
               <li><strong>Deployable anywhere.</strong> Because it&apos;s a standard static site, you can host it on Vercel, Railway, Cloudflare Pages, or others. We recommend Vercel for ease.</li>
             </ul>
 
@@ -401,7 +401,7 @@ npm -v`}</code></pre>
 
             <h3>A starter prompt to use in Open Code</h3>
             <p>
-              Once your folder is set up (Domain 2) and Node is installed (Domain 4), open your project folder in a terminal, run <code>opencode</code>, and paste a prompt like the one below. Edit the bits in [square brackets] to fit the practice.
+              Once your folder is set up (Section 2) and Node is installed (Section 4), open your project folder in a terminal, run <code>opencode</code>, and paste a prompt like the one below. Edit the bits in [square brackets] to fit the practice.
             </p>
             <div className="prompt-block">
               <p className="prompt-label">Template prompt (copy and adapt)</p>
@@ -464,7 +464,7 @@ npm run dev`}</code></pre>
           </section>
 
           <section id="domain-6" className="section">
-            <p className="kicker">Domain 6</p>
+            <p className="kicker">Section 6</p>
             <h2>Deploy with Vercel and connect DNS</h2>
             <p>
               <strong>Vercel</strong> takes the code from your GitHub repository, builds it, and hosts it on a fast global network. For a front-end-only site it&apos;s free to start and very easy to use. Every time you push a change to GitHub, Vercel can automatically rebuild and publish it.
@@ -543,7 +543,7 @@ npm run dev`}</code></pre>
           </section>
 
           <section id="domain-7" className="section">
-            <p className="kicker">Domain 7</p>
+            <p className="kicker">Section 7</p>
             <h2>Set up Google Workspace on your domain</h2>
             <p>
               <strong>Google Workspace</strong> gives you professional email addresses on your own domain (like <code>jen@yourdomain.co.uk</code>) plus Drive, Docs, Sheets and Calendar. For a small practice it&apos;s a practical base &mdash; but because you may handle patient information, it needs to be configured carefully.
@@ -554,7 +554,7 @@ npm run dev`}</code></pre>
               <li>
                 <span className="step-num">1</span>
                 <div>
-                  <p><strong>Sign up for Google Workspace.</strong> Go to <a href="https://workspace.google.com" target="_blank" rel="noreferrer">workspace.google.com</a> and choose a Business plan. Use your domain (the one you registered in Domain 1). You&apos;ll become the admin.</p>
+                  <p><strong>Sign up for Google Workspace.</strong> Go to <a href="https://workspace.google.com" target="_blank" rel="noreferrer">workspace.google.com</a> and choose a Business plan. Use your domain (the one you registered in Section 1). You&apos;ll become the admin.</p>
                 </div>
               </li>
               <li>
@@ -608,7 +608,7 @@ npm run dev`}</code></pre>
           </section>
 
           <section id="domain-8" className="section">
-            <p className="kicker">Domain 8</p>
+            <p className="kicker">Section 8</p>
             <h2>Helpful tools for a clinical practice</h2>
             <p>
               A few tools that can make day-to-day work easier, chosen with patient confidentiality in mind.
@@ -643,7 +643,7 @@ npm run dev`}</code></pre>
           </section>
 
           <section id="domain-9" className="section">
-            <p className="kicker">Domain 9</p>
+            <p className="kicker">Section 9</p>
             <h2>A sensible structure for medical records</h2>
             <p>
               This is a practical, lightweight approach for a very small private practice. It is <strong>not</strong> a replacement for a proper clinical system, and it comes with real limits &mdash; read the caveats at the end of this section.
