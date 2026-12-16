@@ -9,6 +9,7 @@ type Section = {
 
 const sections: Section[] = [
   { id: 'how-it-works', label: 'How the site works', kicker: 'The basics', title: 'What your website actually is' },
+  { id: 'git', label: 'Git basics', kicker: 'Version control', title: 'Git: the basics (and why you don\'t need to memorise it)' },
   { id: 'favicon', label: 'Favicon & branding', kicker: 'Branding', title: 'The small details that make it feel real' },
   { id: 'seo', label: 'Search (SEO)', kicker: 'SEO', title: 'Helping people find the practice on Google' },
   { id: 'social', label: 'Social sharing', kicker: 'Sharing', title: 'How your link looks when shared' },
@@ -105,6 +106,53 @@ export default function Advanced() {
             <div className="note">
               <p className="note-title">Why this architecture is a good choice</p>
               <p>Each piece has one job and can be replaced independently. Don&apos;t like Vercel later? Move the same repo to Cloudflare Pages or Netlify. Want a different developer? They get a normal GitHub repo. This is what “no regrets” looks like in practice.</p>
+            </div>
+          </section>
+
+          <section id="git" className="section">
+            <p className="kicker">Version control</p>
+            <h2>Git: the basics (and why you don&apos;t need to memorise it)</h2>
+            <p>
+              <strong>Git</strong> is the change-history tool behind GitHub. It keeps snapshots of your project so you can see what changed, undo mistakes, and safely try ideas. You already met it in the getting-started guide &mdash; this is just the mental model.
+            </p>
+
+            <h3>The three commands that matter most</h3>
+            <ol className="steps">
+              <li>
+                <span className="step-num">1</span>
+                <div>
+                  <p><strong>Add</strong> &mdash; choose which changed files to include in the next snapshot.</p>
+                  <pre><code>git add .</code></pre>
+                </div>
+              </li>
+              <li>
+                <span className="step-num">2</span>
+                <div>
+                  <p><strong>Commit</strong> &mdash; save a snapshot with a short message describing it.</p>
+                  <pre><code>git commit -m "Update contact details"</code></pre>
+                </div>
+              </li>
+              <li>
+                <span className="step-num">3</span>
+                <div>
+                  <p><strong>Push</strong> &mdash; upload your commits to GitHub (which is what triggers Vercel to publish).</p>
+                  <pre><code>git push</code></pre>
+                </div>
+              </li>
+            </ol>
+
+            <p>A couple of handy checks:</p>
+            <pre><code>{`git status    # what has changed?
+git pull      # get the latest from GitHub (useful if you edited on another machine)`}</code></pre>
+
+            <div className="note tip">
+              <p className="note-title">You don&apos;t need to memorise this</p>
+              <p>
+                Open Code (or any AI coding tool) can run Git commands for you from plain English. You can just say things like
+                <em> “show me what changed”</em>, <em>“commit this with a clear message”</em>, or <em>“push my changes to GitHub”</em>.
+                A detailed understanding of Git isn&apos;t required &mdash; it&apos;s enough to know the idea: <strong>add</strong> selects changes,
+                <strong> commit</strong> saves a snapshot, <strong>push</strong> publishes it.
+              </p>
             </div>
           </section>
 
